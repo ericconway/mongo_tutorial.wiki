@@ -1,6 +1,9 @@
 # Welcome to the mongo_tutorial wiki!
 
+## Getting Started with Mongo DB
+
 **1.  Download and install Mongodb**
+
 https://www.mongodb.com/download-center?_ga=2.124132303.491637010.1526431934-983194859.1526431933#enterprise
 
 Select Windows x64
@@ -23,6 +26,7 @@ More info:
 https://docs.mongodb.com/manual/tutorial/install-mongodb-enterprise-on-windows/
 
 **2.  Start & Run Mongodb Enterprise**
+
 open a windows command prompt
 
   run cmd.exe from the Start menu - type into the text box
@@ -40,6 +44,7 @@ look for message "[initandlisten] waiting for connections on port 27017"
 
 
 **3.  Connect to Mongo DB and create a document collection**
+
 Open up a second command shell
 
 run the Mongo Shell...
@@ -55,6 +60,7 @@ Create new connection, or switch to existing collection
 `  use customers`
 
 **4.  Insert Data into the new customers collection**
+
 insert a record into the customers database
 
 `  db.customers.insertOne( { "name" : "Eric Conway", "email" : "conway.eric@gmail.com" })`
@@ -72,6 +78,7 @@ insert a few more customers.  Notice that one also includes a phone number....
 `  db.customers.insertMany([ {"name" : "Kara Conway", "email" : "kbc917@gmail.com"}, {"name" : "Jessica Conway", "email" : "jlconway113@gmail.com", "cell" : "440-769-7757"} ])`
 
 **5.  Run queries to pull data out of the document collection**
+
 Select all records from the customer collection....
 
 `  db.customers.find()`
@@ -89,6 +96,7 @@ Now that index is created you can search the indexed email field for a given sea
 `  db.customers.find( { $text: { $search: "gmail" } } )`
   
 **6.  Investigate command shell commands...**
+
   type the following, then hit the Tab key....
 
 `  db.customers.  (hit TAB key)`
@@ -100,6 +108,7 @@ Now that index is created you can search the indexed email field for a given sea
 `  db.customers.deleteOne( {name: "Eric Conway"})  - delete a record`
   
 **7.  Explore MongoDB Compass GUI (Graphical User Interface) **
+
 Open MongoDB Compass from the Start menu
 
 In the Connect to Host form:  Hostname=localhost, Port=27017.  Hit CONNECT.
