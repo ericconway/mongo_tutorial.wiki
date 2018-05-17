@@ -2,16 +2,24 @@
 
 **1.  Download and install Mongodb**
 https://www.mongodb.com/download-center?_ga=2.124132303.491637010.1526431934-983194859.1526431933#enterprise
+
 Select Windows x64
+
 Click Download
 In the dialog box select MSI installer
+
 This will copy a file to your local machine named : mongodb-win32-x86_64-enterprise-windows-64-3.6.4-signed.msi
+
 Double click this file to launch the installer
+
 Select all defaults.  Installation level choose "Complete" installation
-Installer will run and complete.  
+
+Installer will run and complete. 
+ 
 Dialog may come up for Mongo Compass, click through that for now.
 
 More info:
+
 https://docs.mongodb.com/manual/tutorial/install-mongodb-enterprise-on-windows/
 
 **2.  Start & Run Mongodb Enterprise**
@@ -31,19 +39,25 @@ look for message "[initandlisten] waiting for connections on port 27017"
 **3.  Connect to Mongo DB and create a document collection**
 Open up a second command shell
 run the Mongo Shell...
+
 `"C:\Program Files\MongoDB\Server\3.6\bin\mongo.exe"`
 
 display the current collection
+
 `  db`
   
 Create new connection, or switch to existing collection
+
 `  use customers`
 
 **4.  Insert Data into the new customers collection**
 insert a record into the customers database
-  db.customers.insertOne( { "name" : "Eric Conway", "email" : "conway.eric@gmail.com" })
+
+`  db.customers.insertOne( { "name" : "Eric Conway", "email" : "conway.eric@gmail.com" })`
+
 Insert another:
-  db.customers.insertOne( { "name" : "Crissy Conway", "email" : "crisconway@gmail.com" })
+
+`  db.customers.insertOne( { "name" : "Crissy Conway", "email" : "crisconway@gmail.com" })`
 
 retrieve all records in the customers table
   db.customers.find()
