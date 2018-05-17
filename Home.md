@@ -20,10 +20,10 @@ open a windows command prompt
 
 In the command shell...
 Create data directory for mongodbmd - this creates a directory at c:\data\db
-  md \data\db
+`  md \data\db`
 
 Run the MongoDb Enterprise in command shell
-  "C:\Program Files\MongoDB\Server\3.6\bin\mongod.exe"
+`  "C:\Program Files\MongoDB\Server\3.6\bin\mongod.exe"`
   
 look for message "[initandlisten] waiting for connections on port 27017"
 
@@ -31,13 +31,13 @@ look for message "[initandlisten] waiting for connections on port 27017"
 **3.  Connect to Mongo DB and create a document collection**
 Open up a second command shell
 run the Mongo Shell...
-"C:\Program Files\MongoDB\Server\3.6\bin\mongo.exe"
+`"C:\Program Files\MongoDB\Server\3.6\bin\mongo.exe"`
 
 display the current collection
-  db
+`  db`
   
 Create new connection, or switch to existing collection
-  use customers
+`  use customers`
 
 **4.  Insert Data into the new customers collection**
 insert a record into the customers database
