@@ -13,6 +13,10 @@
 
 `]`
 
+* Note that a JSON array is wrapped in square brackets...[  ]
+* A single JSON object is wrapped in curly brackets...{  }
+* Multiple JSON objects within a JSON Array are listed in a comma-separated list
+
 For example for my Customers collection here is a formatted array of Customer objects that I can import into the mongoDb.  This should be copied into a file.
 
 `[`
